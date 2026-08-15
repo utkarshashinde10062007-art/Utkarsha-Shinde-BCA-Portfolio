@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NovaCart | E-Commerce Mini Project</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="shop-page">
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="brand" href="index.html"><span>NC</span> NovaCart.</a>
+      <div class="nav-links">
+        <a href="index.html">Portfolio</a>
+        <a href="#shop">Shop</a>
+        <button id="cartBtn" class="cart-btn">Cart <b id="cartCount">0</b></button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="shop">
+    <section class="shop-hero">
+      <div class="container">
+        <p class="eyebrow">MINI PROJECT 02</p>
+        <h1>Simple things.<br><span>Better shopping.</span></h1>
+        <p>NovaCart is a demo e-commerce website created by Utkarsha Shinde using HTML, CSS and JavaScript.</p>
+        <div class="filter-row">
+          <button class="filter active" data-filter="all">All</button>
+          <button class="filter" data-filter="fashion">Fashion</button>
+          <button class="filter" data-filter="tech">Tech</button>
+          <button class="filter" data-filter="home">Home</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="shop-products section">
+      <div class="container">
+        <div id="products" class="products-grid">
+          <article class="product" data-category="fashion">
+            <div class="product-art art-1">👟</div><span class="product-cat">FASHION</span>
+            <h3>Urban Sneakers</h3><p>Everyday comfort sneakers.</p><strong>₹1,499</strong>
+            <button class="add-cart" data-name="Urban Sneakers" data-price="1499">Add to cart</button>
+          </article>
+          <article class="product" data-category="tech">
+            <div class="product-art art-2">🎧</div><span class="product-cat">TECH</span>
+            <h3>Wave Headphones</h3><p>Wireless audio for daily use.</p><strong>₹2,299</strong>
+            <button class="add-cart" data-name="Wave Headphones" data-price="2299">Add to cart</button>
+          </article>
+          <article class="product" data-category="home">
+            <div class="product-art art-3">☕</div><span class="product-cat">HOME</span>
+            <h3>Minimal Mug</h3><p>A simple ceramic coffee mug.</p><strong>₹399</strong>
+            <button class="add-cart" data-name="Minimal Mug" data-price="399">Add to cart</button>
+          </article>
+          <article class="product" data-category="tech">
+            <div class="product-art art-4">⌨️</div><span class="product-cat">TECH</span>
+            <h3>Compact Keyboard</h3><p>Clean desk, compact setup.</p><strong>₹1,899</strong>
+            <button class="add-cart" data-name="Compact Keyboard" data-price="1899">Add to cart</button>
+          </article>
+          <article class="product" data-category="fashion">
+            <div class="product-art art-5">👜</div><span class="product-cat">FASHION</span>
+            <h3>Daily Tote</h3><p>Roomy and practical carry bag.</p><strong>₹899</strong>
+            <button class="add-cart" data-name="Daily Tote" data-price="899">Add to cart</button>
+          </article>
+          <article class="product" data-category="home">
+            <div class="product-art art-6">🪴</div><span class="product-cat">HOME</span>
+            <h3>Desk Plant</h3><p>A tiny green touch for your desk.</p><strong>₹299</strong>
+            <button class="add-cart" data-name="Desk Plant" data-price="299">Add to cart</button>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="cartPanel" class="cart-panel">
+    <div class="cart-head"><h2>Your Cart</h2><button id="closeCart">×</button></div>
+    <div id="cartItems" class="cart-items"><p class="muted">Your cart is empty.</p></div>
+    <div class="cart-total"><span>Total</span><strong id="cartTotal">₹0</strong></div>
+    <button id="checkoutBtn" class="btn primary full">Demo Checkout</button>
+  </div>
+  <div id="overlay" class="overlay"></div>
+  <script src="script.js"></script>
+</body>
+</html>
